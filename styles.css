@@ -1,0 +1,33 @@
+body {
+    background-color: #0f678f;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+.product-card {
+    background-color: #3d56ba;
+    font-family: "Old English Text MT", "Engravers Old English", serif;
+    color: #002F6C;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    border: 2px solid #002F6C;
+    width: 150px;
+    text-align: center;
+}
+.product-card h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px
+}
+.product-card p {
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+button {
+    background-color: #e8ebf0;
+    color: #2a4eb9;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
